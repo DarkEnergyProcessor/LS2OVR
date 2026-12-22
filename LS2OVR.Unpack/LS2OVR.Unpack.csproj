@@ -15,7 +15,7 @@
     <PackageReference Include="CommandLineParser" Version="2.3.0" Condition="'$(TargetFramework)' == 'net40'" />
     <PackageReference Include="CommandLineParser" Version="2.4.3" Condition="'$(TargetFramework)' != 'net40'" />
     <PackageReference Include="Newtonsoft.Json" Version="13.0.1" />
-    <PackageReference Include="YamlDotNet" Version="6.0.0" />
+    <PackageReference Include="YamlDotNet" Version="18.1.2" />
   </ItemGroup>
 
   <ItemGroup>
